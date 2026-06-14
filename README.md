@@ -1,54 +1,109 @@
 # Hi, I'm Siri
 
-Computer Science Engineering Student interested in Cloud Computing, DevOps, Infrastructure Automation, and Platform Engineering.
+Cloud, DevOps, and Security enthusiast passionate about building production-inspired systems using AWS-native services, Kubernetes, Infrastructure as Code, and AI-powered automation.
 
-I enjoy building cloud-native applications, automating infrastructure, and developing solutions that combine AI, security, and cloud technologies.
+I enjoy designing cloud-native platforms, automating operations, implementing security controls, and exploring how Generative AI and multi-agent systems can improve modern infrastructure.
+
+---
+
+## About Me
+
+* Computer Science Engineering Student
+* Hands-on experience building AWS security and automation projects
+* Interested in Cloud Engineering, DevOps, Platform Engineering, and Cloud Security
+* Exploring Generative AI applications and Multi-Agent AI Orchestration
+* Strong believer in learning by building real implementations
+
+---
 
 ## Tech Stack
 
-### Cloud
-AWS
+### Cloud & Security
+
+* AWS
+* Cloud Security
+* IAM
+* CloudWatch
+* SNS
+* S3
+* CloudTrail
+* AWS Config
 
 ### Containers & Orchestration
-Docker • Kubernetes
 
-### Infrastructure as Code
-Terraform • Ansible
+* Docker
+* Kubernetes
+
+### Infrastructure & Automation
+
+* Terraform
+* Ansible
+* Infrastructure as Code (IaC)
 
 ### CI/CD & Version Control
-Jenkins • GitHub Actions • Git
 
-### Programming
-Python
+* Git
+* GitHub Actions
+* Jenkins
 
-### Configuration & Markup
-YAML • JSON
+### Programming & Scripting
+
+* Python
+
+### AI & Emerging Technologies
+
+* Generative AI
+* Multi-Agent AI Orchestration
+* AI Workflow Design
+
+### Configuration & Data Formats
+
+* YAML
+* JSON
+
+---
+
 ## Featured Projects
 
-### Cloud Guardian AI
-AI-powered cloud governance and security platform for identifying security risks, misconfigurations, and compliance issues across cloud environments.
-
 ### KRONOS
-Cloud-based data pipeline project built using AWS, Terraform, Docker, and Python to automate infrastructure provisioning and data processing workflows.
 
-### Compliance Automation Platform
-Cloud compliance monitoring solution that automates policy validation, auditing, and compliance reporting.
+Cloud-native anomaly detection platform demonstrating end-to-end infrastructure provisioning, GitOps workflows, monitoring, observability, and Kubernetes deployment using AWS and Terraform.
+
+**Technologies:** AWS, EKS, Terraform, ArgoCD, Prometheus, Grafana, Istio, Kubernetes
+
+---
+
+### Cloud Guardian AI
+
+Serverless AWS compliance and security monitoring platform that evaluates cloud events, performs risk analysis, delivers alerts, and provides security visibility using AWS-native services.
+
+**Technologies:** AWS Lambda, Kinesis, SNS, S3, Athena, Glue, CloudTrail, AWS Config, QuickSight
+
+---
+
+### AWS Auto-Healing Compliance Monitoring System
+
+Event-driven security automation platform that detects non-compliant infrastructure changes and automatically remediates security group violations.
+
+**Technologies:** AWS Lambda, CloudWatch, SNS, EC2, IAM, S3
+
+---
 
 ## Currently Learning
 
-- Advanced Kubernetes
-- AWS Solution Architecture
-- Linux Administration
-- Networking Fundamentals
-- Monitoring and Observability
-- Infrastructure as Code Best Practices
-- Site Reliability Engineering (SRE)
-- Platform Engineering
+* Advanced Kubernetes
+* AWS Solutions Architecture
+* Platform Engineering
+* Site Reliability Engineering (SRE)
+* Monitoring and Observability
+* Linux Administration
+* Networking Fundamentals
+* Production System Design
+
+---
 
 
+## details 
 
-contacts
-
-LinkedIn: [Siri Kadali](https://www.linkedin.com/in/siri-kadali-952953413)
-
-Email:kadali.siri28@gmail.com
+* LinkedIn: https://www.linkedin.com/in/siri-kadali-952953413
+* Email: [kadali.siri28@gmail.com](mailto:kadali.siri28@gmail.com)
